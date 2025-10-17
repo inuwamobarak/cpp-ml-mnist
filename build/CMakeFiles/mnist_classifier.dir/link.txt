@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/mnist_classifier.dir/src/main.cpp.o CMakeFiles/mnist_classifier.dir/src/dataset.cpp.o CMakeFiles/mnist_classifier.dir/src/neural_network.cpp.o CMakeFiles/mnist_classifier.dir/src/utils.cpp.o -o mnist_classifier

@@ -1,0 +1,3 @@
+/Users/mobarakinuwa/Downloads/cpp-ml-mnist/build/CMakeFiles/mnist_classifier.dir
+/Users/mobarakinuwa/Downloads/cpp-ml-mnist/build/CMakeFiles/edit_cache.dir
+/Users/mobarakinuwa/Downloads/cpp-ml-mnist/build/CMakeFiles/rebuild_cache.dir
